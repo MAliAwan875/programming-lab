@@ -1,2 +1,11 @@
-# programming-lab
-Computer Programming Lab Tasks and Assignments - BS Software Engineering Technology (SET)
+
+# Computer Programming
+
+**Name:** Muhammad Ali Awan
+
+**Roll No:** 2026-SET-36
+
+**Class:** BS Software Engineering Technology (SET)
+
+**Semester:** 1st Semester
+
